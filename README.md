@@ -1,4 +1,3 @@
-
 # 🍔 The Social Bite
 
 A modern and responsive restaurant website built using HTML, CSS, and JavaScript.
@@ -24,7 +23,7 @@ The Social Bite is a frontend web development project designed to provide a simp
 - Add to Cart functionality
 - Cart total calculation
 - Restaurant services section
-- Login and Sign Up options
+- Login and Sign Up pages
 
 ## 🛠️ Technologies Used
 
@@ -35,13 +34,13 @@ The Social Bite is a frontend web development project designed to provide a simp
 
 ## 📸 Screenshots
 
-### Home Page
+### 🏠 Home Page
 ![Home Page](screenshots/home.png)
 
-### Menu Section
+### 🍕 Menu Section
 ![Menu Section](screenshots/menu.png)
 
-### Cart Section
+### 🛒 Cart Section
 ![Cart Section](screenshots/cart.png)
 
 ## 📂 Project Structure
@@ -52,6 +51,11 @@ The-Social-Bite/
 ├── index.html
 ├── style.css
 ├── script.js
+├── login.html
+├── signup.html
+├── login.css
+├── signup.css
+├── auth.js
 ├── logo.jpg
 ├── images/
 ├── screenshots/
