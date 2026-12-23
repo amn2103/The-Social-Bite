@@ -350,17 +350,100 @@ if (bookBtn) {
     });
 }
 
-// Login / SignUp (placeholder until you add real pages)
-const loginBtn = document.querySelector(".login");
-if (loginBtn) {
-    loginBtn.addEventListener("click", function () {
-        alert("Login feature coming soon!");
-    });
+
+
+
+
+// Open Login and Register Modal   new 
+
+function openAuth(type) {
+
+    closeAuth();
+
+    if (type === "login") {
+        document.getElementById("loginModal").style.display = "flex";
+    }
+
+    else if (type === "register") {
+        document.getElementById("registerModal").style.display = "flex";
+    }
+
 }
 
-const signupBtn = document.querySelector(".signup");
-if (signupBtn) {
-    signupBtn.addEventListener("click", function () {
-        alert("SignUp feature coming soon!");
-    });
+
+// Close Modal
+
+function closeAuth() {
+
+    document.getElementById("loginModal").style.display = "none";
+
+    document.getElementById("registerModal").style.display = "none";
+
 }
+
+
+// Close Modal When Clicking Outside
+
+window.addEventListener("click", function(event) {
+
+    if (event.target.classList.contains("auth-modal")) {
+        closeAuth();
+    }
+
+});
+
+
+// Login Form
+
+document.getElementById("loginForm").addEventListener("submit", function(event) {
+
+    event.preventDefault();
+
+    alert("Login form submitted successfully!");
+
+    this.reset();
+
+    closeAuth();
+
+});
+
+
+// Register Form
+
+document.getElementById("registerForm").addEventListener("submit", function(event) {
+
+    event.preventDefault();
+
+    const inputs = this.querySelectorAll("input");
+
+    const password = inputs[2].value;
+    const confirmPassword = inputs[3].value;
+
+    if (password !== confirmPassword) {
+
+        alert("Passwords do not match!");
+
+        return;
+    }
+
+    alert("Registration form submitted successfully!");
+
+    this.reset();
+
+    closeAuth();
+
+});
+
+// Navbar Login Button
+document.querySelectorAll(".login").forEach(function(button) {
+    button.addEventListener("click", function() {
+        openAuth("login");
+    });
+});
+
+// Navbar SignUp Button
+document.querySelectorAll(".signup").forEach(function(button) {
+    button.addEventListener("click", function() {
+        openAuth("register");
+    });
+});
